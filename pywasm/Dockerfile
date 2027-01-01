@@ -1,11 +1,11 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 ARG WASI_SDK_VERSION=33
 ARG CPYTHON_TAG=v3.14.6
 ARG ZLIB_TAG=v1.3.2
 ARG WASMTIME_VERSION=47.0.2
 
-FROM debian:bookworm AS builder
+FROM debian:bookworm@sha256:b67460dbc208490b4a9bc304fbf64bdbba683ac535343686e2fe5639eeffd9e6 AS builder
 ARG WASI_SDK_VERSION
 ARG CPYTHON_TAG
 ARG ZLIB_TAG
